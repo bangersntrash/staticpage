@@ -1,0 +1,10 @@
+.footer {
+  background-color: #634a27;
+  color: rgb(252, 247, 235);
+  font-family: 'Times New Roman', Times, serif;
+  padding: 15px;
+  text-align: center;
+  font-style: italic;
+  border-top: 2px solid rgb(252, 247, 235);
+;
+}
